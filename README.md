@@ -22,7 +22,32 @@ A full-stack web application designed for managing photography studio bookings e
 
 Follow these steps to get the project running on your local machine.
 
-### 1. Database Configuration
+
+### 1. Main Directory File
+```
+npm install concurrently
+```
+
+### 2. Backend
+
+```
+cd backend
+npm install
+```
+
+### 3. Frontend
+```
+cd frontend
+npm install
+```
+
+### 4. Main Directory File
+```
+npm run dev
+```
+
+
+### 4. Database Configuration
 
 Before running the application, you must set up the MySQL database. Open your MySQL client (like phpMyAdmin or Workbench) and run the following SQL script:
 
